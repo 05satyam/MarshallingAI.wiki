@@ -1,4 +1,5 @@
-# Welcome to the MarshallingAI wiki!
+# Welcome to the MarshallingAI wiki! A central place to find a collection of usefull resource for AI-ML.
+### To add some suggestion please connect on my [Linkedin](https://www.linkedin.com/in/satyam-sm)
 
 
 ## Index
