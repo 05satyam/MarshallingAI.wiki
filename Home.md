@@ -5,3 +5,4 @@
 ## Index
 1. [Cookbooks](https://github.com/05satyam/MarshallingAI/wiki/Cookbooks)
 2. [Study Guides](https://github.com/05satyam/MarshallingAI/wiki/Study-Guides)
+3. [Newsletters](https://github.com/05satyam/MarshallingAI/wiki/Newsletters)
