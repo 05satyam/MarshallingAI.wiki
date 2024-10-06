@@ -1,0 +1,1 @@
+1. [AI by Hand - Dr.Tom Yeh](https://aibyhand.substack.com/)
