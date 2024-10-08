@@ -6,4 +6,5 @@
 3. [conversational-agent-langchain - Marc Fabian Mezger](https://github.com/mfmezger/conversational-agent-langchain)
 
 ## Organizations:
-1. [anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook/blob/main/misc/prompt_caching.ipynb)
+1. [Anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook/blob/main/misc/prompt_caching.ipynb)
+2. [NVIDIA- GenerativeAI-Examples](https://github.com/nvidia/GenerativeAIExamples)
