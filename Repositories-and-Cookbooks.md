@@ -1,4 +1,4 @@
-# Here are some of the good cookbooks. Also, let me know what can I add more...
+# Here are some of the good repositories and cookbooks I have been reading.
 
 ## Content Creators:
 
