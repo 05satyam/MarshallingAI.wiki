@@ -6,3 +6,4 @@
 1. [Repositories and Cookbooks](https://github.com/05satyam/MarshallingAI/wiki/Repositories-and-Cookbooks)
 2. [Study Guides](https://github.com/05satyam/MarshallingAI/wiki/Study-Guides)
 3. [Newsletters](https://github.com/05satyam/MarshallingAI/wiki/Newsletters)
+4. [AI ML Deep Dive Articles](https://github.com/05satyam/MarshallingAI/wiki/AI-ML-Deep-Dive-Articles)
