@@ -7,6 +7,7 @@
 2. [Awesome Generative-AI Guide - aishwaryanr](https://github.com/aishwaryanr/awesome-generative-ai-guide?tab=readme-ov-file#agents)
 3. [Build a Large Language Model (From Scratch) - Sebastian Raschka](https://github.com/rasbt/LLMs-from-scratch)
 4. [conversational-agent-langchain - Marc Fabian Mezger](https://github.com/mfmezger/conversational-agent-langchain)
+5. [AI-ML - Satyam Mittal](https://github.com/05satyam/AI-ML)
 ### Prompts:
 1. [Prompt Engineering Techniques:NirDiaman](https://github.com/NirDiamant/Prompt_Engineering)
 
