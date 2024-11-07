@@ -7,4 +7,4 @@
 2. [Study Guides](https://github.com/05satyam/MarshallingAI/wiki/Study-Guides)
 3. [Newsletters](https://github.com/05satyam/MarshallingAI/wiki/Newsletters)
 4. [AI ML Deep Dive Articles](https://github.com/05satyam/MarshallingAI/wiki/AI-ML-Deep-Dive-Articles)
-5. [Tech - Talks] (https://github.com/05satyam/MarshallingAI/wiki/Tech%E2%80%90Talks)
+5. [Tech - Talks](https://github.com/05satyam/MarshallingAI/wiki/Tech%E2%80%90Talks)
